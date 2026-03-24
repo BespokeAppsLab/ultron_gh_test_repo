@@ -1,0 +1,21 @@
+name: Enforce Main Branch Flow
+
+on:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  enforce-dev-to-main:
+    name: Restrict Main Merges
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify Origin Branch
+        run: |
+          if [ "${{ github.head_ref }}" != "dev" ]; then
+            echo "❌ CRITICAL ERROR: Commits to the 'main' branch must ONLY come from the 'dev' branch!"
+            echo "You are trying to open a PR from: '${{ github.head_ref }}'."
+            echo "Workflow Rule: Developers must merge their work into 'dev' first, test it, and then orchestrate a controlled release by opening a PR from 'dev' to 'main'."
+            exit 1
+          fi
+          echo "✅ Branch architecture valid. PR originates from 'dev'."
