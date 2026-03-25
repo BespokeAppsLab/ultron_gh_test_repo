@@ -1,0 +1,5 @@
+{
+  "title": "Multi-repo test. Create hello.txt.",
+  "job": "Multi-repo test. Create hello.txt.",
+  "agent_backend": "claude-code"
+}
