@@ -1,0 +1,7 @@
+{
+  "id": "90a5f411-b15c-4e8b-826c-3fb5b61f62fd",
+  "title": "Create a project scaffold: (1) Create a GitHub issue titled",
+  "agent": "claude-code",
+  "description": "Create a project scaffold: (1) Create a GitHub issue titled 'chore: init project scaffold' using the gh CLI. (2) Create the following folders and files with meaningful markdown content: docs/README.md (project overview with sections: Purpose, Quick Start, Links), docs/architecture.md (sections: Overview, Components, Data Flow, Security), src/README.md (sections: Setup, Structure, Development, Testing), tasks/TODO.md (task backlog: Set up CI/CD pipeline, Write unit tests, Add linting config, Set up staging environment), .github/CONTRIBUTING.md (sections: Branching Strategy, Pull Requests, Code Style, Review Process). Each file should have 20-30 lines of real placeholder markdown. (3) git add and commit all files with message 'chore: init project scaffold'. (4) git push origin. (5) Open a PR using gh pr create referencing the issue. (6) Close the issue.",
+  "createdAt": "2026-04-02T13:38:55.260Z"
+}
