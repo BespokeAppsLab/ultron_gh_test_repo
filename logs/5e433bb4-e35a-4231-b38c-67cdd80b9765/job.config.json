@@ -1,0 +1,7 @@
+{
+  "id": "5e433bb4-e35a-4231-b38c-67cdd80b9765",
+  "title": "Create a project scaffold: (1) Create a GitHub issue titled",
+  "agent": "claude-code",
+  "description": "Create a project scaffold: (1) Create a GitHub issue titled 'chore: init project scaffold' on BespokeAppsLab/ultron_gh_test_repo. (2) Clone the repo and create the following folders and files: docs/README.md (overview of the project), docs/architecture.md (system architecture description with sections: Overview, Components, Data Flow, Security), src/README.md (source code guide with sections: Setup, Structure, Development), tasks/TODO.md (backlog with placeholder tasks like: set up CI, write unit tests, add linting), .github/CONTRIBUTING.md (contribution guide with sections: Branching, PRs, Code Style). Each file should have meaningful placeholder markdown content. (3) Commit all files with message 'chore: init project scaffold'. (4) Push and open a PR. (5) Close the original issue referencing the commit/PR.",
+  "createdAt": "2026-04-02T13:28:45.405Z"
+}
